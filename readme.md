@@ -19,7 +19,7 @@
 ## Memento (備忘錄模式)
 保存 / 還原狀態（undo）
 
-## Observer
+## Observer (觀察者模式)
 一對多通知（訂閱/發布機制）
 
 ## Proxy (代理模式)
